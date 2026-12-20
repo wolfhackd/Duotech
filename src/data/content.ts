@@ -86,6 +86,7 @@ export interface SiteContent {
       title: string;
       value: string;
       hint: string;
+      href?: string;
     }[];
     form: {
       name: string;
@@ -294,18 +295,20 @@ export const CONTENT: Record<Locale, SiteContent> = {
       channels: [
         {
           title: "E-mail Corporativo",
-          value: "contato@duotech.com.br",
+          value: "duotech2027mw@gmail.com",
           hint: "Atendimento comercial e técnico",
+          href: "mailto:duotech2027mw@gmail.com",
         },
         {
           title: "WhatsApp / Plantão 24/7",
-          value: "+55 (11) 99999-2407",
+          value: "+55 (81) 98712-9674",
           hint: "Suporte prioritário para clientes",
+          href: "https://wa.me/5581987129674",
         },
         {
-          title: "Laboratório & Escritório",
-          value: "Av. Paulista, 1000 — São Paulo, SP",
-          hint: "Recebimento de equipamentos sob agendamento",
+          title: "Localidade",
+          value: "Atendimento Remoto",
+          hint: "Atendimento online em todo o Brasil",
         },
       ],
       form: {
@@ -519,18 +522,20 @@ export const CONTENT: Record<Locale, SiteContent> = {
       channels: [
         {
           title: "Corporate Email",
-          value: "contato@duotech.com.br",
+          value: "duotech2027mw@gmail.com",
           hint: "Sales and technical inquiries",
+          href: "mailto:duotech2027mw@gmail.com",
         },
         {
           title: "WhatsApp / 24/7 Desk",
-          value: "+55 (11) 99999-2407",
+          value: "+55 (81) 98712-9674",
           hint: "Priority client support",
+          href: "https://wa.me/5581987129674",
         },
         {
-          title: "Lab & Office",
-          value: "Av. Paulista, 1000 — São Paulo, SP",
-          hint: "Equipment drop-off by appointment",
+          title: "Location",
+          value: "Remote",
+          hint: "Online service across Brazil & worldwide",
         },
       ],
       form: {
@@ -744,18 +749,20 @@ export const CONTENT: Record<Locale, SiteContent> = {
       channels: [
         {
           title: "Correo Corporativo",
-          value: "contato@duotech.com.br",
+          value: "duotech2027mw@gmail.com",
           hint: "Atención comercial y técnica",
+          href: "mailto:duotech2027mw@gmail.com",
         },
         {
           title: "WhatsApp / Guardia 24/7",
-          value: "+55 (11) 99999-2407",
+          value: "+55 (81) 98712-9674",
           hint: "Soporte prioritario para clientes",
+          href: "https://wa.me/5581987129674",
         },
         {
-          title: "Laboratorio & Oficina",
-          value: "Av. Paulista, 1000 — São Paulo, SP",
-          hint: "Recepción de equipos con cita previa",
+          title: "Ubicación",
+          value: "Atención Remota",
+          hint: "Servicio online para todo Brasil y exterior",
         },
       ],
       form: {

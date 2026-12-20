@@ -51,11 +51,8 @@ export function ContactSection({ content }: ContactSectionProps) {
             <div className="mt-8 space-y-4">
               {content.channels.map((channel, index) => {
                 const Icon = channelIcons[index] ?? Mail;
-                return (
-                  <div
-                    key={channel.title}
-                    className="flex items-start gap-4 rounded-xl border border-cyan-400/15 bg-[#071723]/75 p-4"
-                  >
+                const inner = (
+                  <>
                     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-cyan-400/12 text-cyan-300 ring-1 ring-cyan-400/25">
                       <Icon className="h-5 w-5" />
                     </span>
@@ -70,6 +67,30 @@ export function ContactSection({ content }: ContactSectionProps) {
                         {channel.hint}
                       </p>
                     </div>
+                  </>
+                );
+
+                if (channel.href) {
+                  const isExternal = channel.href.startsWith("http");
+                  return (
+                    <a
+                      key={channel.title}
+                      href={channel.href}
+                      target={isExternal ? "_blank" : undefined}
+                      rel={isExternal ? "noopener noreferrer" : undefined}
+                      className="flex items-start gap-4 rounded-xl border border-cyan-400/15 bg-[#071723]/75 p-4 transition-colors hover:border-cyan-400/45 hover:bg-[#091e2e]/85"
+                    >
+                      {inner}
+                    </a>
+                  );
+                }
+
+                return (
+                  <div
+                    key={channel.title}
+                    className="flex items-start gap-4 rounded-xl border border-cyan-400/15 bg-[#071723]/75 p-4"
+                  >
+                    {inner}
                   </div>
                 );
               })}
